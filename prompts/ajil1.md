@@ -17,4 +17,4 @@ Raw model output:
 11. SQL-like characters in email/password do not bypass authentication (R1/R2 security check).
 12. Password is not exposed in the URL or page text after toggle (R4 security check).
 
-Review: final `test-cases.md` has 10 cases. Removed 2 untraceable assumptions (email case normalization and password-in-URL expectation), and moved 2 unsupported lock-duration/reset expectations into clarification notes. The remaining cases map to R1–R5; the number differs because assumptions are tracked separately rather than counted as accepted cases.
+Review: the 12 proposals above are the input to the revised 10-case table. Proposals 1 and 7 each became two cases so the requirements and the two toggle actions can be verified independently. Proposal 5 covers successful login before a lock without asserting a counter reset. Proposal 10 checks attempted login only while the lock is active. Proposals 8 and 9 became clarification questions. Proposals 11 and 12 were excluded because the handout does not specify those behaviors.
