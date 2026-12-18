@@ -1,0 +1,17 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.3, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Munkhgerelt\AppData\Local\Temp\lab14-py314-accfb1c9\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Munkhgerelt\AppData\Local\Temp\lab14-validator-replay-6cfae479
+configfile: pyproject.toml
+collecting ... collected 8 items
+
+tests_ai/test_validators.py::test_valid_email_accepts_standard_address[a@b.co] PASSED [ 12%]
+tests_ai/test_validators.py::test_valid_email_accepts_standard_address[x@y.edu] PASSED [ 25%]
+tests_ai/test_validators.py::test_invalid_email_rejected[] PASSED        [ 37%]
+tests_ai/test_validators.py::test_invalid_email_rejected[@b.co] PASSED   [ 50%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@b] PASSED     [ 62%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@@b.co] PASSED [ 75%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@test.com] PASSED [ 87%]
+tests_ai/test_validators.py::test_password_strength_classes PASSED       [100%]
+
+============================== 8 passed in 0.05s ==============================
