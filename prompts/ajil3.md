@@ -5,4 +5,4 @@ Prompt: “Given demo-v2.html, suggest a replacement for the broken #loginBtn lo
 
 Raw model output: `getByText('Нэвтрэх', { exact: true })` is a likely self-healing locator because it targets visible button text; confidence is moderate because text can change. Prefer `getByRole('button', { name: 'Нэвтрэх' })` as the semantic locator because it uses the accessible role and name.
 
-Observed: ID locator on v2 failed; text and semantic locators passed on both v1 and v2. See `results/pw-*.txt`.
+Observed: The ID locator passed on v1 and timed out on v2. The text locator ran on v2 and passed. The role locator passed on both versions. See `results/pw-*.txt` and `tests_pw/login.spec.ts`.
