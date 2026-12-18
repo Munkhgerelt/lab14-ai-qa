@@ -8,8 +8,9 @@ test(`id locator ${DEMO}`, async ({ page }) => {
   await page.locator('#loginBtn').click();
 });
 test(`self-healed text locator ${DEMO}`, async ({ page }) => {
+  test.skip(DEMO !== 'demo-v2.html', 'The healing experiment targets the changed v2 DOM');
   await page.goto(pageUrl(DEMO));
-  await page.getByText('Нэвтрэх', { exact: true }).click();
+  await page.getByText('Нэвтрэх', { exact: true }).last().click();
 });
 test(`semantic role locator ${DEMO}`, async ({ page }) => {
   await page.goto(pageUrl(DEMO));

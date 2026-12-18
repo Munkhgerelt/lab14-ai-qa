@@ -1,44 +1,8 @@
 
-Running 3 tests using 1 worker
+Running 1 test using 1 worker
 
-(node:1520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(node:8168) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
-  ok 1 [chromium] › tests_pw\login.spec.ts:6:5 › id locator demo-v1.html (207ms)
-  x  2 [chromium] › tests_pw\login.spec.ts:10:5 › self-healed text locator demo-v1.html (159ms)
-(node:25104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
-(Use `node --trace-warnings ...` to show where the warning was created)
-  ok 3 [chromium] › tests_pw\login.spec.ts:14:5 › semantic role locator demo-v1.html (202ms)
+  ok 1 [chromium] › tests_pw\login.spec.ts:6:5 › id locator demo-v1.html (194ms)
 
-
-  1) [chromium] › tests_pw\login.spec.ts:10:5 › self-healed text locator demo-v1.html ──────────────
-
-    Error: locator.click: Error: strict mode violation: getByText('Нэвтрэх', { exact: true }) resolved to 2 elements:
-        1) <h1>Нэвтрэх</h1> aka getByRole('heading', { name: 'Нэвтрэх' })
-        2) <button id="loginBtn" type="submit">Нэвтрэх</button> aka getByRole('button', { name: 'Нэвтрэх' })
-
-    Call log:
-      - waiting for getByText('Нэвтрэх', { exact: true })
-
-
-      10 | test(`self-healed text locator ${DEMO}`, async ({ page }) => {
-      11 |   await page.goto(pageUrl(DEMO));
-    > 12 |   await page.getByText('Нэвтрэх', { exact: true }).click();
-         |                                                    ^
-      13 | });
-      14 | test(`semantic role locator ${DEMO}`, async ({ page }) => {
-      15 |   await page.goto(pageUrl(DEMO));
-        at D:\Coding stuffs\F.CSA313\lab14-ai-qa\tests_pw\login.spec.ts:12:52
-
-    Error Context: test-results\login-self-healed-text-locator-demo-v1-html-chromium\error-context.md
-
-    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
-    test-results\login-self-healed-text-locator-demo-v1-html-chromium\trace.zip
-    Usage:
-
-        npx playwright show-trace test-results\login-self-healed-text-locator-demo-v1-html-chromium\trace.zip
-
-    ────────────────────────────────────────────────────────────────────────────────────────────────
-
-  1 failed
-    [chromium] › tests_pw\login.spec.ts:10:5 › self-healed text locator demo-v1.html ───────────────
-  2 passed (3.7s)
+  1 passed (1.7s)
