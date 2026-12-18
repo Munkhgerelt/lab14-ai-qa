@@ -1,0 +1,55 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.3, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Munkhgerelt\AppData\Local\Temp\lab14-py314-accfb1c9\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Munkhgerelt\AppData\Local\Temp\lab14-validator-replay-6cfae479
+configfile: pyproject.toml
+collecting ... collected 8 items
+
+tests_ai/test_validators.py::test_valid_email_accepts_standard_address[a@b.co] PASSED [ 12%]
+tests_ai/test_validators.py::test_valid_email_accepts_standard_address[x@y.edu] PASSED [ 25%]
+tests_ai/test_validators.py::test_invalid_email_rejected[] PASSED        [ 37%]
+tests_ai/test_validators.py::test_invalid_email_rejected[@b.co] FAILED   [ 50%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@b] FAILED     [ 62%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@@b.co] FAILED [ 75%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@test.com] PASSED [ 87%]
+tests_ai/test_validators.py::test_password_strength_classes PASSED       [100%]
+
+================================== FAILURES ===================================
+_____________________ test_invalid_email_rejected[@b.co] ______________________
+
+email = '@b.co'
+
+    @pytest.mark.parametrize("email", ["", "@b.co", "a@b", "a@@b.co", "a@test.com"])
+    def test_invalid_email_rejected(email):
+>       assert not is_valid_email(email)
+E       AssertionError: assert not True
+E        +  where True = is_valid_email('@b.co')
+
+tests_ai\test_validators.py:10: AssertionError
+______________________ test_invalid_email_rejected[a@b] _______________________
+
+email = 'a@b'
+
+    @pytest.mark.parametrize("email", ["", "@b.co", "a@b", "a@@b.co", "a@test.com"])
+    def test_invalid_email_rejected(email):
+>       assert not is_valid_email(email)
+E       AssertionError: assert not True
+E        +  where True = is_valid_email('a@b')
+
+tests_ai\test_validators.py:10: AssertionError
+____________________ test_invalid_email_rejected[a@@b.co] _____________________
+
+email = 'a@@b.co'
+
+    @pytest.mark.parametrize("email", ["", "@b.co", "a@b", "a@@b.co", "a@test.com"])
+    def test_invalid_email_rejected(email):
+>       assert not is_valid_email(email)
+E       AssertionError: assert not True
+E        +  where True = is_valid_email('a@@b.co')
+
+tests_ai\test_validators.py:10: AssertionError
+=========================== short test summary info ===========================
+FAILED tests_ai/test_validators.py::test_invalid_email_rejected[@b.co] - Asse...
+FAILED tests_ai/test_validators.py::test_invalid_email_rejected[a@b] - Assert...
+FAILED tests_ai/test_validators.py::test_invalid_email_rejected[a@@b.co] - As...
+========================= 3 failed, 5 passed in 0.15s =========================
