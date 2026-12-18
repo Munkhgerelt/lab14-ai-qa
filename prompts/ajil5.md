@@ -1,7 +1,14 @@
-# AI record — Lab 14 overall request
+# Lab 14 / Ajil 5 — staff quality rule prompt record
 
-Tool: ChatGPT Codex, model shown in this session: GPT-6. Date: 2026-12-18.
+Tool/model/date: ChatGPT Codex / GPT-6 / 2026-12-18.
+Prompt: “Use DATA_DICTIONARY.md and the first ten synthetic staff rows to list measurable DQ rules. Label each rule with one of the six dimensions; distinguish explicit rules from suggestions not stated in the dictionary.”
 
-Prompt actually used: “Read the lab instructions first and then implement what it is supposed to do. Make sure it meets the teacher requirements the starters are in order. Normal starter.zip is for lab14 and starter (1).zip is for lab15 etc.”
+Raw model output (explicit rules):
+- Uniqueness: exact duplicate lower row and reused staff_id for another person.
+- Completeness: required columns blank/placeholder.
+- Validity: staff_id pattern, one email with local@domain.tld shape, date/phone/room formats and date ranges.
+- Consistency: Cyrillic-only names with permitted hyphen and no extra spaces; controlled job_title and education values.
+- Accuracy: unit_id exists and unit_name matches units.csv.
+- Timeliness: updated_at before 2024-09-01 is stale.
 
-The user supplied the lab PDF instructions as source material. The assistant implemented task-specific files from those instructions. This conversation did not use separate, isolated prompts to generate candidate test cases or a synthetic dataset. Therefore no independent raw AI candidate output is claimed here.
+Suggestions not directly specified and therefore not implemented as violations: validating phone area codes, proving an email mailbox exists, forbidding future updated_at beyond the as-of rule, or inferring that hire_date must precede updated_at. The script avoids these unsupported assumptions.

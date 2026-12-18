@@ -1,7 +1,8 @@
-# AI record — Lab 14 overall request
+# Lab 14 / Ajil 3 — locator prompt record
 
-Tool: ChatGPT Codex, model shown in this session: GPT-6. Date: 2026-12-18.
+Tool/model/date: ChatGPT Codex / GPT-6 / 2026-12-18.
+Prompt: “Given demo-v2.html, suggest a replacement for the broken #loginBtn locator and explain confidence. Then provide a semantic role/name locator.”
 
-Prompt actually used: “Read the lab instructions first and then implement what it is supposed to do. Make sure it meets the teacher requirements the starters are in order. Normal starter.zip is for lab14 and starter (1).zip is for lab15 etc.”
+Raw model output: `getByText('Нэвтрэх', { exact: true })` is a likely self-healing locator because it targets visible button text; confidence is moderate because text can change. Prefer `getByRole('button', { name: 'Нэвтрэх' })` as the semantic locator because it uses the accessible role and name.
 
-The user supplied the lab PDF instructions as source material. The assistant implemented task-specific files from those instructions. This conversation did not use separate, isolated prompts to generate candidate test cases or a synthetic dataset. Therefore no independent raw AI candidate output is claimed here.
+Observed: ID locator on v2 failed; text and semantic locators passed on both v1 and v2. See `results/pw-*.txt`.

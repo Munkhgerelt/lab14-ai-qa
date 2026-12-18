@@ -1,13 +1,13 @@
 
 Running 3 tests using 1 worker
 
-(node:7160) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(node:1520) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
   ok 1 [chromium] › tests_pw\login.spec.ts:6:5 › id locator demo-v1.html (207ms)
-  x  2 [chromium] › tests_pw\login.spec.ts:10:5 › self-healed text locator demo-v1.html (141ms)
-(node:16472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+  x  2 [chromium] › tests_pw\login.spec.ts:10:5 › self-healed text locator demo-v1.html (159ms)
+(node:25104) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
-  ok 3 [chromium] › tests_pw\login.spec.ts:14:5 › semantic role locator demo-v1.html (200ms)
+  ok 3 [chromium] › tests_pw\login.spec.ts:14:5 › semantic role locator demo-v1.html (202ms)
 
 
   1) [chromium] › tests_pw\login.spec.ts:10:5 › self-healed text locator demo-v1.html ──────────────
@@ -41,4 +41,4 @@ Running 3 tests using 1 worker
 
   1 failed
     [chromium] › tests_pw\login.spec.ts:10:5 › self-healed text locator demo-v1.html ───────────────
-  2 passed (3.5s)
+  2 passed (3.7s)
