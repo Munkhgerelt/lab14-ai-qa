@@ -1,26 +1,42 @@
 ============================= test session starts =============================
-platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Python314\python.exe
+platform win32 -- Python 3.14.3, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Munkhgerelt\AppData\Local\Temp\lab14-py314-accfb1c9\Scripts\python.exe
 cachedir: .pytest_cache
-rootdir: D:\Coding stuffs\F.CSA313\lab14-ai-qa
+rootdir: C:\Users\Munkhgerelt\Desktop\VSC\School\F.CSA313\Lab14
 configfile: pyproject.toml
-collecting ... collected 17 items
+testpaths: tests_ai, test_check_staff.py
+collecting ... collected 32 items
 
-tests_ai/test_validators.py::test_valid_email_accepts_standard_address[a@b.co] PASSED [  5%]
-tests_ai/test_validators.py::test_valid_email_accepts_standard_address[x@y.edu] PASSED [ 11%]
-tests_ai/test_validators.py::test_invalid_email_rejected[] PASSED        [ 17%]
-tests_ai/test_validators.py::test_invalid_email_rejected[@b.co] PASSED   [ 23%]
-tests_ai/test_validators.py::test_invalid_email_rejected[a@b] PASSED     [ 29%]
-tests_ai/test_validators.py::test_invalid_email_rejected[a@@b.co] PASSED [ 35%]
-tests_ai/test_validators.py::test_invalid_email_rejected[a@test.com] PASSED [ 41%]
-tests_ai/test_validators.py::test_password_strength_classes PASSED       [ 47%]
-test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 52%]
-test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 58%]
-test_check_staff.py::test_u2_duplicate_identifier_for_other_person PASSED [ 64%]
-test_check_staff.py::test_completeness_missing_and_clean PASSED          [ 70%]
-test_check_staff.py::test_validity_bad_phone_and_clean PASSED            [ 76%]
-test_check_staff.py::test_consistency_bad_script_and_clean PASSED        [ 82%]
-test_check_staff.py::test_accuracy_wrong_unit_name_and_clean PASSED      [ 88%]
-test_check_staff.py::test_timeliness_old_and_boundary_clean PASSED       [ 94%]
-test_check_staff.py::test_k_anonymity_singleton_and_shared_group PASSED  [100%]
+tests_ai/test_validators.py::test_valid_email_accepts_standard_address[a@b.co] PASSED [  3%]
+tests_ai/test_validators.py::test_valid_email_accepts_standard_address[x@y.edu] PASSED [  6%]
+tests_ai/test_validators.py::test_invalid_email_rejected[] PASSED        [  9%]
+tests_ai/test_validators.py::test_invalid_email_rejected[@b.co] PASSED   [ 12%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@b] PASSED     [ 15%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@@b.co] PASSED [ 18%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@test.com] PASSED [ 21%]
+tests_ai/test_validators.py::test_password_strength_classes PASSED       [ 25%]
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 28%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 31%]
+test_check_staff.py::test_u2_duplicate_identifier_for_other_person PASSED [ 34%]
+test_check_staff.py::test_completeness_finds_missing_and_placeholder_values PASSED [ 37%]
+test_check_staff.py::test_completeness_accepts_blank_optional_fields PASSED [ 40%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[email-@b.co-V1 email \u0444\u043e\u0440\u043c\u0430\u0442] PASSED [ 43%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[email-a@b.-V1 email \u0444\u043e\u0440\u043c\u0430\u0442] PASSED [ 46%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[email-a b@c.co-V1 email \u0444\u043e\u0440\u043c\u0430\u0442] PASSED [ 50%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[email-a@b.co;c@d.co-V1 email \u0444\u043e\u0440\u043c\u0430\u0442] PASSED [ 53%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[ext_phone-12-V2 ext_phone \u0444\u043e\u0440\u043c\u0430\u0442] PASSED [ 56%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[room-321\u04e8-V3 room \u0444\u043e\u0440\u043c\u0430\u0442] PASSED [ 59%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[room-321o-V3 room \u0444\u043e\u0440\u043c\u0430\u0442] PASSED [ 62%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[staff_id-S1234-V4 staff_id \u0444\u043e\u0440\u043c\u0430\u0442] PASSED [ 65%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[hire_date-2026-09-02-V5 hire_date \u043e\u0433\u043d\u043e\u043e] PASSED [ 68%]
+test_check_staff.py::test_validity_finds_bad_formats_and_future_hire_date[updated_at-20240831-V5 updated_at \u043e\u0433\u043d\u043e\u043e] PASSED [ 71%]
+test_check_staff.py::test_validity_accepts_cyrillic_room_and_ignores_placeholders PASSED [ 75%]
+test_check_staff.py::test_consistency_finds_lookalike_and_unlisted_values PASSED [ 78%]
+test_check_staff.py::test_consistency_accepts_mongolian_letters_and_hyphen PASSED [ 81%]
+test_check_staff.py::test_accuracy_finds_unknown_unit_and_wrong_name PASSED [ 84%]
+test_check_staff.py::test_accuracy_accepts_the_reference_and_leaves_missing_fields_to_completeness PASSED [ 87%]
+test_check_staff.py::test_timeliness_finds_a_date_just_before_the_cutoff PASSED [ 90%]
+test_check_staff.py::test_timeliness_accepts_the_cutoff_and_leaves_bad_format_to_validity PASSED [ 93%]
+test_check_staff.py::test_k_anonymity_singleton_and_shared_group PASSED  [ 96%]
+test_check_staff.py::test_summary_counts_one_row_across_dimensions PASSED [100%]
 
-============================= 17 passed in 0.05s ==============================
+============================= 32 passed in 0.10s ==============================

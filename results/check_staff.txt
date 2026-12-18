@@ -13,137 +13,59 @@
 
 == Completeness ==
   Мөр 29: C1 email дутуу
+  Мөр 53: C1 room орлуулагч утга
   Мөр 56: C1 email дутуу
   Мөр 66: C1 email дутуу
   Мөр 69: C1 email дутуу
+  Мөр 85: C1 ext_phone орлуулагч утга
+  Мөр 91: C1 room орлуулагч утга
+  Мөр 94: C1 ext_phone орлуулагч утга
   Мөр 105: C1 email дутуу
   Мөр 141: C1 email дутуу
   Мөр 143: C1 email дутуу
+  Мөр 152: C1 room орлуулагч утга
   Мөр 160: C1 email дутуу
+  Мөр 199: C1 room орлуулагч утга
+  Мөр 219: C1 room орлуулагч утга
+  Мөр 233: C1 ext_phone орлуулагч утга
+  Мөр 259: C1 room орлуулагч утга
 
 == Validity ==
   Мөр 20: V1 email формат
   Мөр 46: V5 hire_date огноо
-  Мөр 53: V3 room формат
   Мөр 58: V5 hire_date огноо
   Мөр 72: V1 email формат
-  Мөр 85: V2 ext_phone формат
-  Мөр 91: V3 room формат
-  Мөр 94: V2 ext_phone формат
   Мөр 97: V1 email формат
+  Мөр 113: V1 email формат
   Мөр 125: V1 email формат
   Мөр 147: V5 hire_date огноо
   Мөр 151: V1 email формат
-  Мөр 152: V3 room формат
   Мөр 163: V1 email формат
-  Мөр 199: V3 room формат
-  Мөр 219: V3 room формат
-  Мөр 233: V2 ext_phone формат
   Мөр 243: V1 email формат
-  Мөр 259: V3 room формат
   Мөр 270: V1 email формат
   Мөр 274: V5 hire_date огноо
   Мөр 295: V5 hire_date огноо
 
 == Consistency ==
-  Мөр 11: C2 firstname бичлэг
-  Мөр 12: C2 lastname бичлэг
-  Мөр 13: C2 firstname бичлэг
   Мөр 14: C2 firstname бичлэг
-  Мөр 21: C2 lastname бичлэг
-  Мөр 22: C2 lastname бичлэг
-  Мөр 24: C2 firstname бичлэг
-  Мөр 25: C2 firstname бичлэг
-  Мөр 32: C2 firstname бичлэг
-  Мөр 33: C2 firstname бичлэг
   Мөр 38: C2 firstname бичлэг
-  Мөр 51: C2 firstname бичлэг
-  Мөр 53: C2 lastname бичлэг
   Мөр 55: C2 lastname бичлэг
-  Мөр 63: C2 firstname бичлэг
-  Мөр 64: C2 lastname бичлэг
-  Мөр 65: C2 lastname бичлэг
-  Мөр 65: C2 firstname бичлэг
-  Мөр 67: C2 lastname бичлэг
-  Мөр 70: C2 lastname бичлэг
-  Мөр 71: C2 lastname бичлэг
   Мөр 74: C2 firstname бичлэг
   Мөр 76: C4 education жагсаалт
-  Мөр 82: C2 lastname бичлэг
-  Мөр 83: C2 lastname бичлэг
-  Мөр 89: C2 lastname бичлэг
-  Мөр 89: C2 firstname бичлэг
-  Мөр 90: C2 firstname бичлэг
-  Мөр 96: C2 lastname бичлэг
   Мөр 99: C2 firstname бичлэг
   Мөр 100: C2 firstname бичлэг
-  Мөр 101: C2 lastname бичлэг
   Мөр 102: C2 lastname бичлэг
-  Мөр 104: C2 firstname бичлэг
-  Мөр 112: C2 lastname бичлэг
-  Мөр 112: C2 firstname бичлэг
-  Мөр 114: C2 lastname бичлэг
-  Мөр 117: C2 firstname бичлэг
   Мөр 118: C2 firstname бичлэг
-  Мөр 119: C2 lastname бичлэг
-  Мөр 120: C2 firstname бичлэг
-  Мөр 122: C2 firstname бичлэг
   Мөр 122: C4 education жагсаалт
-  Мөр 124: C2 firstname бичлэг
-  Мөр 128: C2 lastname бичлэг
-  Мөр 129: C2 lastname бичлэг
-  Мөр 129: C2 firstname бичлэг
   Мөр 130: C4 education жагсаалт
-  Мөр 134: C2 lastname бичлэг
-  Мөр 134: C2 firstname бичлэг
-  Мөр 136: C2 firstname бичлэг
-  Мөр 140: C2 firstname бичлэг
-  Мөр 145: C2 firstname бичлэг
-  Мөр 146: C2 lastname бичлэг
-  Мөр 148: C2 firstname бичлэг
-  Мөр 156: C2 firstname бичлэг
-  Мөр 159: C2 firstname бичлэг
-  Мөр 160: C2 lastname бичлэг
-  Мөр 162: C2 lastname бичлэг
-  Мөр 167: C2 lastname бичлэг
   Мөр 172: C2 firstname бичлэг
-  Мөр 173: C2 lastname бичлэг
-  Мөр 173: C2 firstname бичлэг
-  Мөр 180: C2 firstname бичлэг
   Мөр 182: C4 education жагсаалт
   Мөр 186: C2 lastname бичлэг
-  Мөр 193: C2 firstname бичлэг
-  Мөр 196: C2 lastname бичлэг
-  Мөр 197: C2 firstname бичлэг
-  Мөр 207: C2 firstname бичлэг
-  Мөр 210: C2 firstname бичлэг
-  Мөр 217: C2 lastname бичлэг
   Мөр 218: C2 lastname бичлэг
-  Мөр 220: C2 lastname бичлэг
-  Мөр 220: C2 firstname бичлэг
-  Мөр 221: C2 firstname бичлэг
-  Мөр 225: C2 lastname бичлэг
   Мөр 225: C4 education жагсаалт
   Мөр 229: C4 education жагсаалт
-  Мөр 233: C2 firstname бичлэг
-  Мөр 236: C2 firstname бичлэг
-  Мөр 238: C2 lastname бичлэг
-  Мөр 239: C2 lastname бичлэг
-  Мөр 242: C2 lastname бичлэг
-  Мөр 252: C2 firstname бичлэг
-  Мөр 254: C2 lastname бичлэг
   Мөр 262: C2 firstname бичлэг
-  Мөр 263: C2 firstname бичлэг
-  Мөр 264: C2 firstname бичлэг
-  Мөр 267: C2 lastname бичлэг
-  Мөр 274: C2 lastname бичлэг
-  Мөр 275: C2 firstname бичлэг
-  Мөр 278: C2 firstname бичлэг
-  Мөр 279: C2 lastname бичлэг
-  Мөр 282: C2 firstname бичлэг
   Мөр 288: C2 lastname бичлэг
-  Мөр 293: C2 lastname бичлэг
-  Мөр 294: C2 lastname бичлэг
 
 == Accuracy ==
   Мөр 36: A2 unit_name лавлахтай зөрсөн
@@ -163,11 +85,12 @@
   Мөр 282: T1 2 жилээс хуучин
 
 ДҮГНЭЛТ (нийт 296 мөр)
+Дэлгэрэнгүй хэсэгт бүх зөрчил, дүгнэлтэд мөр бүрийн эхний хэмжүүрийг тоолов.
 Хэмжүүр         Зөрчилтэй мөр     Оноо
 Uniqueness                 10    96.6%
-Completeness                8    97.3%
-Validity                   22    92.6%
-Consistency                89    69.9%
+Completeness               17    94.3%
+Validity                   14    95.3%
+Consistency                19    93.6%
 Accuracy                    5    98.3%
 Timeliness                  8    97.3%
 

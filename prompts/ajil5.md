@@ -11,4 +11,6 @@ Raw model output (explicit rules):
 - Accuracy: unit_id exists and unit_name matches units.csv.
 - Timeliness: updated_at before 2024-09-01 is stale.
 
-Suggestions not directly specified and therefore not implemented as violations: validating phone area codes, proving an email mailbox exists, forbidding future updated_at beyond the as-of rule, or inferring that hire_date must precede updated_at. The script avoids these unsupported assumptions.
+Suggestions set aside during review: validating phone area codes, proving an email mailbox exists, forbidding future `updated_at` values, and inferring that `hire_date` must precede `updated_at`. The dictionary sets an upper bound for `hire_date` and a staleness cutoff for `updated_at`.
+
+Follow-up check against the handout and starter: the high-level suggestions omitted the lookalike in `мэдээлэл байхгvй`, the distinction between blank optional fields and explicit placeholders, and tests for Mongolian Cyrillic letters such as `Ө` and `Ү`. The updated checker and its tests cover those distinctions. The raw suggestions above describe the original AI output. [Updated rule comparison](../README.md#ai-ийн-саналтай-харьцуулсан-нь)
