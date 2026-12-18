@@ -1,0 +1,4 @@
+name,email,age,country,role
+,not-an-email,0,Mongolia,analyst
+Temuulen Erdene,duplicate@example.test,34,Mongolia,engineer
+Sarnai Bold,duplicate@example.test,120,Japan,designer
