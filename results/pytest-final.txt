@@ -1,0 +1,26 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- C:\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Coding stuffs\F.CSA313\lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 17 items
+
+tests_ai/test_validators.py::test_valid_email_accepts_standard_address[a@b.co] PASSED [  5%]
+tests_ai/test_validators.py::test_valid_email_accepts_standard_address[x@y.edu] PASSED [ 11%]
+tests_ai/test_validators.py::test_invalid_email_rejected[] PASSED        [ 17%]
+tests_ai/test_validators.py::test_invalid_email_rejected[@b.co] PASSED   [ 23%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@b] PASSED     [ 29%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@@b.co] PASSED [ 35%]
+tests_ai/test_validators.py::test_invalid_email_rejected[a@test.com] PASSED [ 41%]
+tests_ai/test_validators.py::test_password_strength_classes PASSED       [ 47%]
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 52%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 58%]
+test_check_staff.py::test_u2_duplicate_identifier_for_other_person PASSED [ 64%]
+test_check_staff.py::test_completeness_missing_and_clean PASSED          [ 70%]
+test_check_staff.py::test_validity_bad_phone_and_clean PASSED            [ 76%]
+test_check_staff.py::test_consistency_bad_script_and_clean PASSED        [ 82%]
+test_check_staff.py::test_accuracy_wrong_unit_name_and_clean PASSED      [ 88%]
+test_check_staff.py::test_timeliness_old_and_boundary_clean PASSED       [ 94%]
+test_check_staff.py::test_k_anonymity_singleton_and_shared_group PASSED  [100%]
+
+============================= 17 passed in 0.06s ==============================
